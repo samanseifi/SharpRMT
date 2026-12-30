@@ -1,0 +1,24 @@
+__pycache__/
+*.py[co]
+*.nb[ic]
+*.egg-info/
+build/
+dist/
+venv/
+env/
+.vscode/
+.pytest_cache/
+
+# results and local files
+outputs/
+archive/
+refs/*.pdf
+
+# LaTeX build files of the manuals
+docs/*.pdf
+docs/*.aux
+docs/*.log
+docs/*.out
+docs/*.toc
+docs/*.fls
+docs/*.fdb_latexmk
